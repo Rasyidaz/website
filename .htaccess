@@ -1,0 +1,9 @@
+RewriteEngine On
+RewriteBase /pcpmiilamteng.com/
+
+# Redirect tanpa ekstensi ke file HTML
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.*)$ $1.html [L]
+
+# Default fallback ke index.html
+DirectoryIndex index.html

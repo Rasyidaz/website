@@ -1,0 +1,286 @@
+.elementor-441 .elementor-element.elementor-element-925d8c5 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 3%;
+    --padding-bottom: 3%;
+    --padding-left: 0%;
+    --padding-right: 0%;
+}
+
+.elementor-441 .elementor-element.elementor-element-925d8c5:not(.elementor-motion-effects-element-type-background), .elementor-441 .elementor-element.elementor-element-925d8c5 > .elementor-motion-effects-container > .elementor-motion-effects-layer {
+    background-color: var( --e-global-color-primary );
+}
+
+.elementor-widget-image .widget-image-caption {
+    color: var( --e-global-color-text );
+    font-family: var( --e-global-typography-text-font-family ), Sans-serif;
+    font-weight: var( --e-global-typography-text-font-weight );
+}
+
+.elementor-441 .elementor-element.elementor-element-6f27e0e img {
+    width: 8%;
+}
+
+.elementor-widget-heading .elementor-heading-title {
+    font-family: var( --e-global-typography-primary-font-family ), Sans-serif;
+    font-weight: var( --e-global-typography-primary-font-weight );
+    color: var( --e-global-color-primary );
+}
+
+.elementor-441 .elementor-element.elementor-element-94cbb5e {
+    text-align: center;
+}
+
+.elementor-441 .elementor-element.elementor-element-94cbb5e .elementor-heading-title {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.elementor-widget-text-editor {
+    color: var( --e-global-color-text );
+    font-family: var( --e-global-typography-text-font-family ), Sans-serif;
+    font-weight: var( --e-global-typography-text-font-weight );
+}
+
+.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap {
+    background-color: var( --e-global-color-primary );
+}
+
+.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap, .elementor-widget-text-editor.elementor-drop-cap-view-default .elementor-drop-cap {
+    color: var( --e-global-color-primary );
+    border-color: var( --e-global-color-primary );
+}
+
+.elementor-441 .elementor-element.elementor-element-8813aba > .elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-441 .elementor-element.elementor-element-8813aba {
+    text-align: center;
+    color: #FFFFFF;
+    font-family: "Montserrat", Sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.elementor-widget-icon-list .elementor-icon-list-item:not(:last-child):after {
+    border-color: var( --e-global-color-text );
+}
+
+.elementor-widget-icon-list .elementor-icon-list-icon i {
+    color: var( --e-global-color-primary );
+}
+
+.elementor-widget-icon-list .elementor-icon-list-icon svg {
+    fill: var( --e-global-color-primary );
+}
+
+.elementor-widget-icon-list .elementor-icon-list-item > .elementor-icon-list-text, .elementor-widget-icon-list .elementor-icon-list-item > a {
+    font-family: var( --e-global-typography-text-font-family ), Sans-serif;
+    font-weight: var( --e-global-typography-text-font-weight );
+}
+
+.elementor-widget-icon-list .elementor-icon-list-text {
+    color: var( --e-global-color-secondary );
+}
+
+.elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+    padding-bottom: calc(6px/2);
+}
+
+.elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+    margin-top: calc(6px/2);
+}
+
+.elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+    margin-right: calc(6px/2);
+    margin-left: calc(6px/2);
+}
+
+.elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-items.elementor-inline-items {
+    margin-right: calc(-6px/2);
+    margin-left: calc(-6px/2);
+}
+
+body.rtl .elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    left: calc(-6px/2);
+}
+
+body:not(.rtl) .elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    right: calc(-6px/2);
+}
+
+.elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-icon i {
+    color: #FFFFFF;
+    transition: color 0.3s;
+}
+
+.elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-icon svg {
+    fill: #FFFFFF;
+    transition: fill 0.3s;
+}
+
+.elementor-441 .elementor-element.elementor-element-d130426 {
+    --e-icon-list-icon-size: 14px;
+    --icon-vertical-offset: 0px;
+}
+
+.elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-icon {
+    padding-right: 0px;
+}
+
+.elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-item > a {
+    font-family: "Montserrat", Sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-text {
+    color: #F3F3F3;
+    transition: color 0.3s;
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-repeater-item-5709ce5.elementor-social-icon {
+    background-color: var( --e-global-color-primary );
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-repeater-item-5709ce5.elementor-social-icon i {
+    color: var( --e-global-color-astglobalcolor5 );
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-repeater-item-5709ce5.elementor-social-icon svg {
+    fill: var( --e-global-color-astglobalcolor5 );
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-repeater-item-c5bc6ad.elementor-social-icon {
+    background-color: var( --e-global-color-primary );
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-repeater-item-c5bc6ad.elementor-social-icon i {
+    color: var( --e-global-color-astglobalcolor5 );
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-repeater-item-c5bc6ad.elementor-social-icon svg {
+    fill: var( --e-global-color-astglobalcolor5 );
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-repeater-item-3d6dfdb.elementor-social-icon {
+    background-color: var( --e-global-color-primary );
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-repeater-item-3d6dfdb.elementor-social-icon i {
+    color: var( --e-global-color-astglobalcolor5 );
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-repeater-item-3d6dfdb.elementor-social-icon svg {
+    fill: var( --e-global-color-astglobalcolor5 );
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-repeater-item-9a82021.elementor-social-icon {
+    background-color: var( --e-global-color-primary );
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-repeater-item-9a82021.elementor-social-icon i {
+    color: var( --e-global-color-astglobalcolor5 );
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-repeater-item-9a82021.elementor-social-icon svg {
+    fill: var( --e-global-color-astglobalcolor5 );
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 {
+    --grid-template-columns: repeat(0, auto);
+    --icon-size: 18px;
+    --grid-column-gap: 5px;
+    --grid-row-gap: 0px;
+}
+
+.elementor-441 .elementor-element.elementor-element-3ed1f36 .elementor-widget-container {
+    text-align: center;
+}
+
+.elementor-theme-builder-content-area {
+    height: 400px;
+}
+
+.elementor-location-header:before, .elementor-location-footer:before {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+@media(max-width: 1024px) {
+    .elementor-441 .elementor-element.elementor-element-6f27e0e img {
+        width:15%;
+    }
+}
+
+@media(max-width: 767px) {
+    .elementor-441 .elementor-element.elementor-element-925d8c5 {
+        --padding-top:13%;
+        --padding-bottom: 3%;
+        --padding-left: 3%;
+        --padding-right: 3%;
+    }
+
+    .elementor-441 .elementor-element.elementor-element-6f27e0e img {
+        width: 26%;
+    }
+
+    .elementor-441 .elementor-element.elementor-element-94cbb5e > .elementor-widget-container {
+        margin: 43px 0px 0px 0px;
+    }
+
+    .elementor-441 .elementor-element.elementor-element-94cbb5e .elementor-heading-title {
+        font-size: 16px;
+    }
+
+    .elementor-441 .elementor-element.elementor-element-8813aba {
+        font-size: 11px;
+        line-height: 1.1em;
+    }
+
+    .elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+        padding-bottom: calc(8px/2);
+    }
+
+    .elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+        margin-top: calc(8px/2);
+    }
+
+    .elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+        margin-right: calc(8px/2);
+        margin-left: calc(8px/2);
+    }
+
+    .elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-items.elementor-inline-items {
+        margin-right: calc(-8px/2);
+        margin-left: calc(-8px/2);
+    }
+
+    body.rtl .elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+        left: calc(-8px/2);
+    }
+
+    body:not(.rtl) .elementor-441 .elementor-element.elementor-element-d130426 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+        right: calc(-8px/2);
+    }
+
+    .elementor-441 .elementor-element.elementor-element-d130426 {
+        --e-icon-list-icon-size: 16px;
+        --icon-vertical-align: flex-start;
+        --icon-vertical-offset: 4px;
+    }
+}
